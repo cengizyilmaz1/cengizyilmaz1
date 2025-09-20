@@ -13,7 +13,7 @@
 ![Entra ID](https://img.shields.io/badge/-Entra%20ID-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 
 ## 💼 Öne Çıkan Repolar
-- 🔐 [Microsoft-Azure-365-Tenant-Find](https://github.com/cengizyilmaz1/Microsoft-Azure-365-Tenant-Find) - https://tenant.365gurusu.com
+- 🔐 [Microsoft-Azure-365-Tenant-Find](https://github.com/cengizyilmaz1/Microsoft-Azure-365-Tenant-Find) - https://tenant-find.cengizyilmaz.net
 
 ## 📫 İletişim
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cengizyilmazz/)
